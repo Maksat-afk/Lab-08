@@ -38,3 +38,24 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+
+## SSR vs SSG
+
+SSG (Генерация статических страниц):
+	•	Страницы создаются во время сборки проекта
+	•	Очень высокая скорость работы
+	•	Используется для блогов и статического контента
+
+SSR (Серверная генерация страниц):
+	•	Страницы создаются на каждый запрос
+	•	Всегда актуальные данные
+	•	Используется для пользовательских панелей, персонализированного контента
+
+ISR (Инкрементальная статическая регенерация):
+	•	Статические страницы обновляются через заданный интервал времени
+	•	Объединяет преимущества SSG и SSR
+
+Производительность:
+	•	SSG быстрее при первой загрузке
+	•	SSR обеспечивает данные в реальном времени
+	•	SSR увеличивает нагрузку на сервер
